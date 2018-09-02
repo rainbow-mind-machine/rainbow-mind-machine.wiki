@@ -34,4 +34,6 @@ new bot who dis:
 
 bot maintenance:
 
-- follow flock script
+- write and run follow flock script
+- update flock lists
+- update flock pages
