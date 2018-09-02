@@ -32,3 +32,6 @@ new bot who dis:
 - on blackbeard, check out release of pod-bots
 - run forever
 
+bot maintenance:
+
+- follow flock script
