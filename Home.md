@@ -1,5 +1,9 @@
 Welcome to the rainbow-mind-machine wiki!
 
-checklists:
+checklist templates:
 
-- [Release Checklist](ReleaseChecklist)
+- [rainbow mind machine release checklist](ReleaseChecklist)
+
+releases:
+
+- [version 23 release checklist](ReleaseChecklist23)
