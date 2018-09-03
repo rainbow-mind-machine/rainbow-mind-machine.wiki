@@ -26,8 +26,8 @@ Pre-release checklist:
       Can they be slimmed?
 - [x] Docker tasks:
     - [x] Is the Dockerfile cloning the repo from the correct URL?
-    - [x] Can a simple (non-mind-machine) python-alpine Dockerfile
-      install the requirements in `requirements.txt`?
+    - [ ] Can a simple (non-mind-machine) python-alpine Dockerfile
+      install the requirements in `requirements.txt`? (NEEDS SCRIPT)
 
 ## Tests Checklist
 
