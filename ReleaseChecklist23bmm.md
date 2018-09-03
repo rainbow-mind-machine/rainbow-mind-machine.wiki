@@ -26,6 +26,7 @@ Pre-release checklist:
       Can they be slimmed?
 - [x] Docker tasks:
     - [x] Is the Dockerfile cloning the repo from the correct URL?
+    - [ ] Is the Dockerfile cloning the repo from the correct branch?
     - [ ] Can a simple (non-mind-machine) python-alpine Dockerfile
       install the requirements in `requirements.txt`? (NEEDS SCRIPT)
 
@@ -40,6 +41,8 @@ Test checklist:
 - [ ] Docker
     - [x] Can the Docker container be created using the shell script?
     - [ ] Does `python setup.py test` pass inside the container?
+    - [x] Is the Dockerfile cloning the repo from the correct URL?
+    - [ ] Is the Dockerfile cloning the repo from the correct branch?
 - [ ] Documentation
     - [ ] Does `mkdocs build` work?
     - [ ] Is updated documentation ready to deploy?
@@ -47,6 +50,7 @@ Test checklist:
 ## Release Checklist
 
 - [ ] Create a release branch
+- [ ] Before you create a tag: is the Dockerfile cloning the repo from the correct URL and branch?
 - [ ] Before you create a tag: have git submodules been switched to HTTPS? (submodules should not use SSH for release)
 - [ ] Create tags for new version, from release branch HEAD
 - [ ] Test downloading and installing the release from Github in a virtual environment
