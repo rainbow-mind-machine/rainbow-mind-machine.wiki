@@ -24,9 +24,9 @@ Pre-release checklist:
     - [x] `git submodule foreach git checkout master; git submodule foreach git pull origin master`
     - [x] Does this release include any large files? Are they necessary?
       Can they be slimmed?
-- [ ] Docker tasks:
-    - [ ] Is the Dockerfile cloning the repo from the correct URL?
-    - [ ] Can a simple (non-mind-machine) python-alpine Dockerfile
+- [x] Docker tasks:
+    - [x] Is the Dockerfile cloning the repo from the correct URL?
+    - [x] Can a simple (non-mind-machine) python-alpine Dockerfile
       install the requirements in `requirements.txt`?
 
 ## Tests Checklist
@@ -35,10 +35,10 @@ The second step is to go through the build, run, and test process.
 
 Test checklist:
 
-- [ ] Nose tests
-    - [ ] Does `python setup.py test` pass?
+- [x] Nose tests
+    - [x] Does `python setup.py test` pass?
 - [ ] Docker
-    - [ ] Can the Docker container be created using the shell script?
+    - [x] Can the Docker container be created using the shell script?
     - [ ] Does `python setup.py test` pass inside the container?
 - [ ] Documentation
     - [ ] Does `mkdocs build` work?
