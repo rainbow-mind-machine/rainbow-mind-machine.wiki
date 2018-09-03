@@ -20,11 +20,11 @@ Pre-release checklist:
       `docs/index.md` page) been updated?
     - [x] Has Readme been updated/quickstart instructions tested?
 - [ ] Git tasks:
-    - [ ] Is the submodule using HTTPS? (should not use SSH)
-    - [ ] Have submodules been updated? 
-    - [ ] `git submodule foreach git checkout master; git submodule foreach git pull origin master`
-    - [ ] Does this release include any large files? Are they necessary?
+    - [x] Have submodules been updated? 
+    - [x] `git submodule foreach git checkout master; git submodule foreach git pull origin master`
+    - [x] Does this release include any large files? Are they necessary?
       Can they be slimmed?
+    - [ ] Before you create a tag: have submodules been switched to HTTPS? (should not use SSH)
 - [ ] Docker tasks:
     - [ ] Is the Dockerfile cloning the repo from the correct URL?
     - [ ] Can a simple (non-mind-machine) python-alpine Dockerfile
