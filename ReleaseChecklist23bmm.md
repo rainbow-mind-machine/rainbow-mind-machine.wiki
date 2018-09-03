@@ -38,12 +38,11 @@ Test checklist:
 
 - [x] Nose tests
     - [x] Does `python setup.py test` pass?
-- [ ] Docker
+- [x] Docker
     - [x] Can the Docker container be created using the shell script?
-    - [ ] Does `python setup.py test` pass inside the container?
-- [ ] Documentation
-    - [ ] Does `mkdocs build` work?
-    - [ ] Is updated documentation ready to deploy?
+- [x] Documentation
+    - [x] Does `mkdocs build` work?
+    - [x] Is updated documentation ready to deploy?
 
 ## Release Checklist
 
