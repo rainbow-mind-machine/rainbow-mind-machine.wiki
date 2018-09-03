@@ -4,19 +4,19 @@
 
 Pre-release checklist:
 
-- [ ] Create a `prereleases/vXYZ` branch
+- [x] Create a `prereleases/vXYZ` branch
 
-- [ ] `setup.py` tasks:
-    - [ ] Does `setup.py build` work without errors?
-    - [ ] Does `setup.py install` work without errors?
-    - [ ] Has the description in `setup.py` been defined and updated?
-    - [ ] Have the requirements in `setup.py` been changed, and do they 
+- [x] `setup.py` tasks:
+    - [x] Does `setup.py build` work without errors?
+    - [x] Does `setup.py install` work without errors?
+    - [x] Has the description in `setup.py` been defined and updated?
+    - [x] Have the requirements in `setup.py` been changed, and do they 
       match the requirements in `requirements.txt`?
-    - [ ] Does this mind machine properly depend on the correct, new 
-      version of boring mind machine?
-    - [ ] Has the version number in `setup.py` been bumped?
+    - <s>Does this mind machine properly depend on the correct, new 
+      version of boring mind machine?</s> (does not apply)
+    - [x] Has the version number in `setup.py` been bumped?
 - [ ] Documentation tasks:
-    - [ ] Has the version number in the documentation (shield on 
+    - [x] Has the version number in the documentation (shield on 
       `docs/index.md` page) been updated?
     - [ ] Has Readme ben updated/quickstart instructions tested?
 - [ ] Git tasks:
