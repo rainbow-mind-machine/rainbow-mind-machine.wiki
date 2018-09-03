@@ -15,10 +15,10 @@ Pre-release checklist:
     - <s>Does this mind machine properly depend on the correct, new 
       version of boring mind machine?</s> (does not apply)
     - [x] Has the version number in `setup.py` been bumped?
-- [ ] Documentation tasks:
+- [x] Documentation tasks:
     - [x] Has the version number in the documentation (shield on 
       `docs/index.md` page) been updated?
-    - [ ] Has Readme ben updated/quickstart instructions tested?
+    - [x] Has Readme been updated/quickstart instructions tested?
 - [ ] Git tasks:
     - [ ] Is the submodule using HTTPS? (should not use SSH)
     - [ ] Have submodules been updated? 
