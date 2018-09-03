@@ -26,9 +26,9 @@ Pre-release checklist:
       Can they be slimmed?
 - [x] Docker tasks:
     - [x] Is the Dockerfile cloning the repo from the correct URL?
-    - [ ] Is the Dockerfile cloning the repo from the correct branch?
-    - [ ] Can a simple (non-mind-machine) python-alpine Dockerfile
-      install the requirements in `requirements.txt`? (NEEDS SCRIPT)
+    - [x] Is the Dockerfile cloning the repo from the correct branch? (`prereleases/vXYZ`)
+    - [x] Can a simple (non-mind-machine) python-alpine Dockerfile
+      install the requirements in `requirements.txt`? ~(NEEDS SCRIPT)~ (DONE)
 
 ## Tests Checklist
 
@@ -41,8 +41,6 @@ Test checklist:
 - [ ] Docker
     - [x] Can the Docker container be created using the shell script?
     - [ ] Does `python setup.py test` pass inside the container?
-    - [x] Is the Dockerfile cloning the repo from the correct URL?
-    - [ ] Is the Dockerfile cloning the repo from the correct branch?
 - [ ] Documentation
     - [ ] Does `mkdocs build` work?
     - [ ] Is updated documentation ready to deploy?
