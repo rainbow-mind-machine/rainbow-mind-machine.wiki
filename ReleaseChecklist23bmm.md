@@ -19,12 +19,11 @@ Pre-release checklist:
     - [x] Has the version number in the documentation (shield on 
       `docs/index.md` page) been updated?
     - [x] Has Readme been updated/quickstart instructions tested?
-- [ ] Git tasks:
+- [x] Git tasks:
     - [x] Have submodules been updated? 
     - [x] `git submodule foreach git checkout master; git submodule foreach git pull origin master`
     - [x] Does this release include any large files? Are they necessary?
       Can they be slimmed?
-    - [ ] Before you create a tag: have submodules been switched to HTTPS? (should not use SSH)
 - [ ] Docker tasks:
     - [ ] Is the Dockerfile cloning the repo from the correct URL?
     - [ ] Can a simple (non-mind-machine) python-alpine Dockerfile
@@ -48,6 +47,7 @@ Test checklist:
 ## Release Checklist
 
 - [ ] Create a release branch
+- [ ] Before you create a tag: have git submodules been switched to HTTPS? (submodules should not use SSH for release)
 - [ ] Create tags for new version, from release branch HEAD
 - [ ] Test downloading and installing the release from Github in a virtual environment
 - [ ] Build and upload distribution for PyPI
