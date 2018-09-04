@@ -1,6 +1,22 @@
+
+## Tests Checklist
+
+Go through the build, run, and test process.
+
+Test checklist:
+
+- [ ] Nose tests
+    - [ ] Does `python setup.py test` pass?
+- [ ] Docker
+    - [ ] Can the Docker container be created using the shell script?
+    - [ ] Does `python setup.py test` pass inside the container?
+- [ ] Documentation
+    - [ ] Does `mkdocs build` work?
+    - [ ] Is updated documentation ready to deploy?
+
 ## Pre-Release Checklist
 
-Pre-release checklist:
+Go through the pre-release checklist:
 
 - [ ] Create a `prereleases/vXYZ` branch
 
@@ -16,7 +32,7 @@ Pre-release checklist:
 - [ ] Documentation tasks:
     - [ ] Has the version number in the documentation (shield on 
       `docs/index.md` page) been updated?
-    - [ ] Has Readme ben updated/quickstart instructions tested?
+    - [ ] Has Readme been updated/quick start instructions tested?
 - [ ] Git tasks:
     - [ ] Is the submodule using HTTPS? (should not use SSH)
     - [ ] Have submodules been updated? 
@@ -27,21 +43,6 @@ Pre-release checklist:
     - [ ] Is the Dockerfile cloning the repo from the correct URL?
     - [ ] Can a simple (non-mind-machine) python-alpine Dockerfile
       install the requirements in `requirements.txt`?
-
-## Tests Checklist
-
-The second step is to go through the build, run, and test process.
-
-Test checklist:
-
-- [ ] Nose tests
-    - [ ] Does `python setup.py test` pass?
-- [ ] Docker
-    - [ ] Can the Docker container be created using the shell script?
-    - [ ] Does `python setup.py test` pass inside the container?
-- [ ] Documentation
-    - [ ] Does `mkdocs build` work?
-    - [ ] Is updated documentation ready to deploy?
 
 ## Release Checklist
 
