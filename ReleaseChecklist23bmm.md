@@ -1,5 +1,20 @@
 # Release Process Checklist for Boring Mind Machine Version 23
 
+
+## Tests Checklist
+
+The second step is to go through the build, run, and test process.
+
+Test checklist:
+
+- [x] Nose tests
+    - [x] Does `python setup.py test` pass?
+- [x] Docker
+    - [x] Can the Docker container be created using the shell script?
+- [x] Documentation
+    - [x] Does `mkdocs build` work?
+    - [x] Is updated documentation ready to deploy?
+
 ## Pre-Release Checklist
 
 Pre-release checklist:
@@ -29,20 +44,6 @@ Pre-release checklist:
     - [x] Is the Dockerfile cloning the repo from the correct branch? (`prereleases/vXYZ`)
     - [x] Can a simple (non-mind-machine) python-alpine Dockerfile
       install the requirements in `requirements.txt`? ~(NEEDS SCRIPT)~ (DONE)
-
-## Tests Checklist
-
-The second step is to go through the build, run, and test process.
-
-Test checklist:
-
-- [x] Nose tests
-    - [x] Does `python setup.py test` pass?
-- [x] Docker
-    - [x] Can the Docker container be created using the shell script?
-- [x] Documentation
-    - [x] Does `mkdocs build` work?
-    - [x] Is updated documentation ready to deploy?
 
 ## Release Checklist
 
