@@ -7,8 +7,8 @@ The second step is to go through the build, run, and test process.
 
 Test checklist:
 
-- [ ] Nose tests
-    - [ ] Does `python setup.py test` pass?
+- [X] Nose tests
+    - [x] Does `python setup.py test` pass?
 - [ ] Docker
     - [ ] Can the Docker container be created using the shell script?
     - [ ] Does `python setup.py test` pass inside the container?
