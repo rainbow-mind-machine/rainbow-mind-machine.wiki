@@ -10,7 +10,8 @@ Test checklist:
 - [X] Nose tests
     - [x] Does `python setup.py test` pass?
 - [ ] Docker
-    - [ ] Can the Docker container be created using the shell script?
+    - [ ] Is the Dockerfile cloning the repo from the correct URL?
+    - [ ] Can the Docker image be created from the script?
     - [ ] Does `python setup.py test` pass inside the container?
 - [ ] Documentation
     - [ ] Does `mkdocs build` work?
