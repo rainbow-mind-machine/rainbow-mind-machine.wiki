@@ -19,7 +19,7 @@ Work on the `dev` branch to accomplish the following:
 
 ## Pre-Release Checklist (Prereleases Branch)
 
-- [ ] Create a `prereleases/vXYZ` branch
+- [x] Create a `prereleases/v23` branch
 
 Docker:
 
