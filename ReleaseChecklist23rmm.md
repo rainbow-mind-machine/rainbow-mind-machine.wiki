@@ -24,8 +24,8 @@ Work on the `dev` branch to accomplish the following:
 
 Docker:
 
-- [ ] Has Dockerfile been updated to use the correct prereleases branch?
-- [ ] Can the Docker container be created using the shell script?
+- [x] Has Dockerfile been updated to use the correct prereleases branch?
+- [x] Can the Docker container be created using the shell script?
 - [ ] Can a simple (non-mind-machine) python-alpine Dockerfile
   install the requirements in `requirements.txt`? (Test Dockerfile)
 - [ ] Does `python setup.py test` pass inside the container?
