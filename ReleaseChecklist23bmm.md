@@ -1,7 +1,5 @@
 # Release Process Checklist for Boring Mind Machine Version 23
 
-
-
 ## Before You Release Checklist (Dev Branch)
 
 Work on the `dev` branch to accomplish the following:
