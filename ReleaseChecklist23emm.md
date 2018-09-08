@@ -1,5 +1,6 @@
 # Release Process Checklist for Embarcadero Mind Machine Version 23
 
+**COMPLETED: 2018/09/08 14:30**
 
 ## Before You Release Checklist (Dev Branch)
 
@@ -44,7 +45,7 @@ Git:
 - [x] Build and upload distribution for PyPI
 - [x] Test downloading and installing the release from PyPI into a virtual environment (wait for newest version of boring mind machine to propagate)
 - [x] Add new tag to build list for Dockerhub and trigger build
-- [ ] Test downloading and running the new version container image from Dockerhub `docker pull rainbowmindmachine/embarcaderomindmachine:v23` (wait for newest version to propagate)
+- [x] Test downloading and running the new version container image from Dockerhub `docker pull rainbowmindmachine/embarcaderomindmachine:v23` (wait for newest version to propagate)
 
 ## Post-Release
 
