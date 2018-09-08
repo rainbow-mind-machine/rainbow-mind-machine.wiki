@@ -30,6 +30,7 @@ Git:
 - [ ] `git submodule foreach git checkout master; git submodule foreach git pull origin master`
 - [ ] If this release includes large files, can they be slimmed?
 
+## STOP: Complete the pre-release checklist for all mind machines before proceeding
 
 ## Release Checklist (Releases Branch)
 
