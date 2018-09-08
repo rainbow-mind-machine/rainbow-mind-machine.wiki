@@ -44,7 +44,7 @@ Git:
 - [x] Build and upload distribution for PyPI
 - [x] Test downloading and installing the release from PyPI into a virtual environment (wait for newest version of boring mind machine to propagate)
 - [x] Add new tag to build list for Dockerhub and trigger build
-- [ ] Test downloading and running the new version container image from Dockerhub `docker pull rainbowmindmachine/embarcaderomindmachine:23` (wait for newest version to propagate)
+- [ ] Test downloading and running the new version container image from Dockerhub `docker pull rainbowmindmachine/embarcaderomindmachine:v23` (wait for newest version to propagate)
 
 ## Post-Release
 
