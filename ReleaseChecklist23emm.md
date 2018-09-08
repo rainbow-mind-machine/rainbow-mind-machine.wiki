@@ -37,9 +37,9 @@ Git:
 
 ## Release Checklist (Releases Branch)
 
-- [ ] Create a release branch
-- [ ] Create tags for new version, from release branch HEAD
-- [ ] Test downloading and installing the release from Github in a virtual environment
+- [x] Create a release branch
+- [x] Create tags for new version, from release branch HEAD
+- [x] Test downloading and installing the release from Github in a virtual environment
 - [ ] Build and upload distribution for PyPI
 - [ ] Test downloading and installing the release from PyPI into a virtual environment
 - [ ] Add new tag to build list for Dockerhub and trigger build
