@@ -50,6 +50,6 @@ Git:
 - [x] Test downloading and installing the release from Github in a virtual environment
 - [x] Pin version of boring mind machine in setup.py
 - [x] Build and upload distribution for PyPI
-- [ ] Test downloading and installing the release from PyPI into a virtual environment (wait for newest version of boring mind machine to propagate)
+- [x] Test downloading and installing the release from PyPI into a virtual environment (wait for newest version of boring mind machine to propagate)
 - [ ] Add new tag to build list for Dockerhub and trigger build
 - [ ] Test downloading and running the new version container image from Dockerhub
