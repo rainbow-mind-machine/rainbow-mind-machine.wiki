@@ -9,8 +9,8 @@ Work on the `dev` branch to accomplish the following:
 - [x] Does `python setup.py test` pass?
 - [x] Does `mkdocs build` work?
 - [ ] Is documentation ready to deploy? (Skim)
-    - [ ] do the docs contain correct constructors?
-    - [ ] streamline extraction of python code from mkdocs and running it as tests (pandoc filter)
+    - [x] do the docs contain correct constructors? method calls?
+    - TODO: streamline extraction of python code from mkdocs and running it as tests (pandoc filter)
 - [x] Has Readme been updated? are links all ok?
 - [ ] Have quick start instructions been tested?
 
