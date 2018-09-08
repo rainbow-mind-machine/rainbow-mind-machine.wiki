@@ -36,10 +36,10 @@ Git:
 
 - [x] Before you switch submodules: have all relevant changes to `prereleases` been merged back into `dev`?
     - [x] see PR #61
-- [ ] Is the submodule using HTTPS? (should not use SSH)
-- [ ] Have submodules been updated? 
-- [ ] `git submodule foreach git checkout master; git submodule foreach git pull origin master`
-- [ ] If this release includes large files, can they be slimmed?
+- [x] Do the submodules in .gitmodules use HTTPS? (should not use SSH)
+- [x] Have submodules been updated? 
+- [x] `git submodule foreach git checkout master; git submodule foreach git pull origin master`
+- [x] If this release includes large files, can they be slimmed?
 
 
 ## Release Checklist (Releases Branch)
