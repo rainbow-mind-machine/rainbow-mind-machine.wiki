@@ -1,5 +1,7 @@
 # Release Process Checklist for Boring Mind Machine Version 23
 
+**COMPLETED 2018/09/08 14:25**
+
 ## Before You Release Checklist (Dev Branch)
 
 Work on the `dev` branch to accomplish the following:
@@ -43,7 +45,7 @@ Git:
 - [x] Build and upload distribution for PyPI
 - [x] Test downloading and installing the release from PyPI into a virtual environment
 - [x] Add new tag to build list for Dockerhub and trigger build
-- [ ] Test downloading and running the new version container image from Dockerhub `docker pull rainbowmindmachine/boringmindmachine:v23` (wait for newest version to propagate)
+- [X] Test downloading and running the new version container image from Dockerhub `docker pull rainbowmindmachine/boringmindmachine:v23` (wait for newest version to propagate)
 
 ## Post-Release
 
