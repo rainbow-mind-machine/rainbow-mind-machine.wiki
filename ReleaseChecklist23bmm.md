@@ -25,11 +25,11 @@ Docker:
 - [x] Can the Docker container be created using the shell script?
 - [x] Can a simple (non-mind-machine) python-alpine Dockerfile
   install the requirements in `requirements.txt`? (Test Dockerfile)
-- [ ] Does `python setup.py test` pass inside the container?
+- [x] Does `python setup.py test` pass inside the container?
 
 Git:
 
-- [ ] Is the submodule using HTTPS? (should not use SSH)
+- [x] Is the submodule using HTTPS? (should not use SSH)
 - [x] Have submodules been updated? 
 - [x] `git submodule foreach git checkout master; git submodule foreach git pull origin master`
 - [x] If this release includes large files, can they be slimmed?
