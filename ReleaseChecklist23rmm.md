@@ -56,5 +56,4 @@ Git:
 
 ## Post-Release
 
-- [ ] update `latest` branch
-- [ ] update `stable` branch
+- [x] update `master` (stable) branch
