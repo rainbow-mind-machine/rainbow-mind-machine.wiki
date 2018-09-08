@@ -29,12 +29,13 @@ Docker:
 - [x] Can a simple (non-mind-machine) python-alpine Dockerfile
   install the requirements in `requirements.txt`?
     - [x] TODO: add test install dockerfile
-- [ ] Does `python setup.py test` pass inside the container?
+- [x] Does `python setup.py test` pass inside the container?
     - [x] TODO: add test rmm dockerfile
 
 Git:
 
-- [ ] Before you switch submodules: have all relevant changes to `prereleases` been merged back into `dev`?
+- [x] Before you switch submodules: have all relevant changes to `prereleases` been merged back into `dev`?
+    - [x] see PR #61
 - [ ] Is the submodule using HTTPS? (should not use SSH)
 - [ ] Have submodules been updated? 
 - [ ] `git submodule foreach git checkout master; git submodule foreach git pull origin master`
