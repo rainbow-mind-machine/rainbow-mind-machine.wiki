@@ -34,6 +34,7 @@ Docker:
 
 Git:
 
+- [ ] Before you switch submodules: have all relevant changes to `prereleases` been merged back into `dev`?
 - [ ] Is the submodule using HTTPS? (should not use SSH)
 - [ ] Have submodules been updated? 
 - [ ] `git submodule foreach git checkout master; git submodule foreach git pull origin master`
