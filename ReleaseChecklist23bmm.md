@@ -45,4 +45,8 @@ Git:
 - [ ] Add new tag to build list for Dockerhub and trigger build
 - [ ] Test downloading and running the new version container image from Dockerhub
 
+## Post-Release
+
+- [ ] update `latest` branch
+- [ ] update `stable` branch
 
