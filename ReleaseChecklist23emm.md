@@ -28,10 +28,10 @@ Docker:
 
 Git:
 
-- [ ] Is the submodule using HTTPS? (should not use SSH)
-- [ ] Have submodules been updated? 
-- [ ] `git submodule foreach git checkout master; git submodule foreach git pull origin master`
-- [ ] If this release includes large files, can they be slimmed?
+- [x] Is the submodule using HTTPS? (should not use SSH)
+- [x] Have submodules been updated? 
+- [x] `git submodule foreach git checkout master; git submodule foreach git pull origin master`
+- [x] If this release includes large files, can they be slimmed?
 
 ## STOP: Complete the pre-release checklist for all mind machines before proceeding
 
