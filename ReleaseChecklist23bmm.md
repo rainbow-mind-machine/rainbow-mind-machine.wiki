@@ -42,8 +42,8 @@ Git:
 - [x] Test downloading and installing the release from Github in a virtual environment
 - [x] Build and upload distribution for PyPI
 - [x] Test downloading and installing the release from PyPI into a virtual environment
-- [ ] Add new tag to build list for Dockerhub and trigger build
-- [ ] Test downloading and running the new version container image from Dockerhub
+- [x] Add new tag to build list for Dockerhub and trigger build
+- [ ] Test downloading and running the new version container image from Dockerhub `docker pull rainbowmindmachine/boringmindmachine:v23` (wait for newest version to propagate)
 
 ## Post-Release
 
