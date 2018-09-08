@@ -58,4 +58,5 @@ Git:
 
 ## Post-Release
 
-- [x] update `master` (stable) branch
+- [x] Update `master` (stable) branch
+- [x] Re-make and deploy documentation
