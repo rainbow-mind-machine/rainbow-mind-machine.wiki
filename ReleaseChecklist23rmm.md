@@ -14,7 +14,7 @@ Work on the `dev` branch to accomplish the following:
     - TODO: add concrete examples in rmm shepherd docs
     - TODO: add concrete examples in rmm sheep docs
 - [x] Has Readme been updated? are links all ok?
-- [ ] Have quick start instructions been tested?
+- [x] Have quick start instructions been tested?
 
 
 ## Pre-Release Checklist (Prereleases Branch)
