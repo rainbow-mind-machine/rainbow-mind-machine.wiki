@@ -48,7 +48,7 @@ Git:
 - [x] Create a release branch
 - [x] Create tags for new version, from release branch HEAD
 - [x] Test downloading and installing the release from Github in a virtual environment
-- [ ] Build and upload distribution for PyPI
-- [ ] Test downloading and installing the release from PyPI into a virtual environment
+- [x] Build and upload distribution for PyPI
+- [x] Test downloading and installing the release from PyPI into a virtual environment
 - [ ] Add new tag to build list for Dockerhub and trigger build
 - [ ] Test downloading and running the new version container image from Dockerhub
