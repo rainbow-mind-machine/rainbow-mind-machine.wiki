@@ -8,9 +8,11 @@ Work on the `dev` branch to accomplish the following:
 - [x] Does `setup.py install` work without errors?
 - [x] Does `python setup.py test` pass?
 - [x] Does `mkdocs build` work?
-- [ ] Is documentation ready to deploy? (Skim)
+- [x] Is documentation ready to deploy? (Skim)
     - [x] do the docs contain correct constructors? method calls?
     - TODO: streamline extraction of python code from mkdocs and running it as tests (pandoc filter)
+    - TODO: add concrete examples in rmm shepherd docs
+    - TODO: add concrete examples in rmm sheep docs
 - [x] Has Readme been updated? are links all ok?
 - [ ] Have quick start instructions been tested?
 
