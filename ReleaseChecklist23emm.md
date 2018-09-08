@@ -8,9 +8,10 @@ Work on the `dev` branch to accomplish the following:
 - [x] Does `setup.py build` work without errors?
 - [x] Does `setup.py install` work without errors?
 - [x] Does `python setup.py test` pass?
-- [ ] Does `mkdocs build` work?
-- [ ] Is documentation ready to deploy? (Skim)
-- [ ] Has Readme been updated/quick start instructions tested?
+- [x] Does `mkdocs build` work?
+- [x] Is documentation ready to deploy? (Skim)
+- [x] Has Readme been updated?
+- [x] Have quick start instructions tested?
 
 
 ## Pre-Release Checklist (Prereleases Branch)
