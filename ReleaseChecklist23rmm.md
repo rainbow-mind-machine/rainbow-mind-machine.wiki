@@ -20,6 +20,7 @@ Work on the `dev` branch to accomplish the following:
 ## Pre-Release Checklist (Prereleases Branch)
 
 - [x] Create a `prereleases/v23` branch
+- [x] If changes made to `dev` branch since the prerelease branch was created, were those changes merged in using `git merge --no-ff dev`?
 
 Docker:
 
