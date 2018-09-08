@@ -36,6 +36,7 @@ Git:
 
 - [ ] Create a release branch
 - [ ] Create tags for new version, from release branch HEAD
+- [ ] Push tags
 - [ ] Test downloading and installing the release from Github in a virtual environment
 - [ ] Build and upload distribution for PyPI
 - [ ] Test downloading and installing the release from PyPI into a virtual environment
