@@ -16,15 +16,15 @@ Work on the `dev` branch to accomplish the following:
 
 ## Pre-Release Checklist (Prereleases Branch)
 
-- [ ] Create a `prereleases/vXYZ` branch
+- [x] Create a `prereleases/vXYZ` branch
 
 Docker:
 
-- [ ] Has Dockerfile been updated to use the correct prereleases branch?
-- [ ] Can the Docker container be created using the shell script?
-- [ ] Can a simple (non-mind-machine) python-alpine Dockerfile
+- [x] Has Dockerfile been updated to use the correct prereleases branch?
+- [x] Can the Docker container be created using the shell script?
+- [x] Can a simple (non-mind-machine) python-alpine Dockerfile
   install the requirements in `requirements.txt`? (Test Dockerfile)
-- [ ] Does `python setup.py test` pass inside the container?
+- [x] Does `python setup.py test` pass inside the container?
 
 Git:
 
