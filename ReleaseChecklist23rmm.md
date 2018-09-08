@@ -41,6 +41,7 @@ Git:
 - [x] `git submodule foreach git checkout master; git submodule foreach git pull origin master`
 - [x] If this release includes large files, can they be slimmed?
 
+## STOP: Complete the pre-release checklist for all mind machines before proceeding
 
 ## Release Checklist (Releases Branch)
 
@@ -51,6 +52,3 @@ Git:
 - [ ] Test downloading and installing the release from PyPI into a virtual environment
 - [ ] Add new tag to build list for Dockerhub and trigger build
 - [ ] Test downloading and running the new version container image from Dockerhub
-
-
-
