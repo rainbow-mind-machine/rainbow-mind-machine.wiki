@@ -26,9 +26,11 @@ Docker:
 
 - [x] Has Dockerfile been updated to use the correct prereleases branch?
 - [x] Can the Docker container be created using the shell script?
-- [ ] Can a simple (non-mind-machine) python-alpine Dockerfile
-  install the requirements in `requirements.txt`? (Test Dockerfile)
+- [x] Can a simple (non-mind-machine) python-alpine Dockerfile
+  install the requirements in `requirements.txt`?
+    - [x] TODO: add test install dockerfile
 - [ ] Does `python setup.py test` pass inside the container?
+    - [x] TODO: add test rmm dockerfile
 
 Git:
 
