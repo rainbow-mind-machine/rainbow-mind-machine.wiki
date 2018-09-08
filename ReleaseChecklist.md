@@ -41,7 +41,7 @@ Git:
 - [ ] Build and upload distribution for PyPI
 - [ ] Test downloading and installing the release from PyPI into a virtual environment
 - [ ] Add new tag to build list for Dockerhub and trigger build
-- [ ] Test downloading and running the new version container image from Dockerhub
+- [ ] Test downloading and running the new version container image from Dockerhub `docker pull rainbowmindmachine/rainbowmindmachine:vXYZ`
 
 ## Post-Release
 
