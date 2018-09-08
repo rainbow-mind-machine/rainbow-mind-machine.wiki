@@ -33,6 +33,8 @@ Git:
 - [x] If this release includes large files, can they be slimmed?
 
 
+## STOP: Complete the pre-release checklist for all mind machines before proceeding
+
 ## Release Checklist (Releases Branch)
 
 - [ ] Create a release branch
