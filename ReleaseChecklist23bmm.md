@@ -1,6 +1,6 @@
 # Release Process Checklist for Boring Mind Machine Version 23
 
-**COMPLETED 2018/09/08 14:25**
+**COMPLETED: 2018/09/08 14:25**
 
 ## Before You Release Checklist (Dev Branch)
 
