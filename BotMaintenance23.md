@@ -43,6 +43,14 @@ before you run the pods:
 - [x] tag new release (v23.1)
 - [x] release new pypi version
 
+shim things in:
+
+- [x] dockerfile update to correct branch (releases/v23)
+- [x] bump versions again, since Dockerfile needs to be correct
+- [x] versions bump in setup.py, Readme.md, docs/index.md
+- [x] new tags
+- [x] push tags
+
 dockerhub:
 
 - ooooookay, wait forever for the dockerhub build system
