@@ -8,4 +8,6 @@ Neither are mission-critical (second one might be, arguably, but passes tests...
 Other things we forgot:
 
 - SocialSheep was missing an import logging statement (didn't see that because never actually ran a SocialSheep bot with publish = False)
-
+    - [ ] actually fake-run the apollo bot (Queneau)
+    - [ ] actually fake-run the ginsberg bot (Poem)
+    - [ ] actually fake-run the milton bot (Poem)
