@@ -14,12 +14,12 @@ bluebeard setup:
 
 immediate bot maintenance:
 
-- [ ] update apollo to v23
-- [ ] test apollo with v23
-- [ ] update ginsberg to v23
-- [ ] test ginsberg with v23
-- [ ] update milton to v23
-- [ ] test milton with v23
+- [x] update apollo to v23
+- [x] test apollo with v23
+- [x] update ginsberg to v23
+- [x] test ginsberg with v23
+- [x] update milton to v23
+- [x] test milton with v23
 
 apollo bots:
 
