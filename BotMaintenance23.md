@@ -20,6 +20,8 @@ immediate bot maintenance:
 - [x] test ginsberg with v23
 - [x] update milton to v23
 - [x] test milton with v23
+- [x] update tripos bot
+- [x] test tripos bot
 
 apollo bots:
 
@@ -32,6 +34,7 @@ pod-bots on bluebear:
 - [x] clone pod-bots on bluebear
 - [x] copy keys from maya/blackbeard to bluebear
 - [ ] get new pods running on bluebear
+
 
 longer term maintenance and writeups:
 
