@@ -11,9 +11,17 @@ Neither are mission-critical (second one might be, arguably, but passes tests...
 
 - SocialSheep was missing an import logging statement (didn't see that because never actually ran a SocialSheep bot with publish = False)
     - [x] actually fake-run the apollo bot (Queneau)
-        - 
     - [x] actually fake-run the ginsberg bot (Poem)
     - [x] actually fake-run the milton bot (Poem)
+
+- Apollo Bot:
+    - found a problem with missing `import logging` statements
+- Ginsberg Bot:
+    - found more missing `import logging` statements
+    - found problems with how filenames were being stored before (??) in json keys, had to fix
+- Milton Bot:
+    - print message wtf. "tweeting X. did not tweet X. Finished tweeting X."
+
 
 ## Amendments to Release Process
 
