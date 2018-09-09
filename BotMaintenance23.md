@@ -23,14 +23,14 @@ immediate bot maintenance:
 
 apollo bots:
 
-- [ ] create apollo 14 key
-- [ ] move apollo 14 data into data dir
+- [x] create apollo 14 key
+- [x] move apollo 14 data into data dir
 
 pod-bots on bluebear:
 
-- [ ] update submodules in pod-bots
-- [ ] clone pod-bots on bluebear
-- [ ] copy keys from maya/blackbeard to bluebear
+- [x] update submodules in pod-bots
+- [x] clone pod-bots on bluebear
+- [x] copy keys from maya/blackbeard to bluebear
 - [ ] get new pods running on bluebear
 
 longer term maintenance and writeups:
