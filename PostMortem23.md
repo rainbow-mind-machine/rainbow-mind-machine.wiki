@@ -15,12 +15,14 @@ Neither are mission-critical (second one might be, arguably, but passes tests...
     - [x] actually fake-run the ginsberg bot (Poem)
     - [x] actually fake-run the milton bot (Poem)
 
+## Amendments to Release Process
 
 How do we amend the process?
 
-the real problem here was, **we did not test each real bot. we did not have sheep tests. we were too quick to release before testing.**
-
-this has drawn out the whole process of fixing this library, keep "fixing" the library in the abstract without having a way of testing any of the changes, then everything is constantly moving out from under my own feet, because of my own changes......
+- Number 1 problem: we did not test each real bot.
+    - no sheep tests
+    - no examples were run
+    - too quick to release, this has also been a problem in past
 
 - to fake-run before cutting a release:
     - clone a copy of rmm inside the bot directory
