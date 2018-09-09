@@ -12,25 +12,33 @@ bluebeard setup:
 - [x] get captain hook pod running
 - [x] test captain hook bot pod
 
-bluebear bots:
+immediate bot maintenance:
 
-- [ ] stop exist bot pod
-- [ ] clone new bot pod
-- [ ] run keymaker on maya, copy keys over
-- [ ] fix bots to use rmm v23
-- [ ] get new pods running
+- [ ] update apollo to v23
+- [ ] test apollo with v23
+- [ ] update ginsberg to v23
+- [ ] test ginsberg with v23
+- [ ] update milton to v23
+- [ ] test milton with v23
 
-ginsberg, milton, apolllo:
+apollo bots:
 
-- [ ] update to use v23
-- [ ] update rainbowmindmachine.github.io with blog post (erm, blog with mkdocs plz?)
+- [ ] create apollo 14 key
+- [ ] move apollo 14 data into data dir
 
-apollo bot flock:
+pod-bots on bluebear:
 
-- [ ] upgrade to 23 in new branch
-- [ ] add 14 to the flock
-- [ ] test the flock out standalone
-- [ ] scraping writeup
+- [ ] update submodules in pod-bots
+- [ ] clone pod-bots on bluebear
+- [ ] copy keys from maya/blackbeard to bluebear
+- [ ] get new pods running on bluebear
+
+longer term maintenance and writeups:
+
+- [ ] rainbowmindmachine.github.io writeup blog post with mkdocs plz
+- [ ] apollo scraping writeup
+- [ ] standalone sheep
+- [ ] retiring from twitter
 
 alternatives to twitter:
 
