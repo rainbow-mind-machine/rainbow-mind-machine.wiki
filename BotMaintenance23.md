@@ -42,11 +42,16 @@ before you run the pods:
 - [x] bump version number in index shield
 - [x] tag new release (v23.1)
 - [x] release new pypi version
+
+dockerhub:
+
+- ooooookay, wait forever for the dockerhub build system
 - [ ] update docker et al to point to correct branch
 - [ ] trigger new dockerhub build
 
 ok now run the pods:
 
+- [ ] update docker-compose and Dockerfiles to point to correct tag
 - [ ] get new pods running on bluebear
 
 
