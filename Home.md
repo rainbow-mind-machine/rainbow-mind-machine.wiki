@@ -10,13 +10,16 @@ Welcome to the rainbow-mind-machine wiki!
 
 ### Version 23 Checklists
 
+Release process:
+
 - [Release Checklist Version 23 for boring mind machine](ReleaseChecklist23bmm)
 - [Release Checklist Version 23 for rainbow mind machine](ReleaseChecklist23rmm)
 - [Release Checklist Version 23 for embarcadero mind machine](ReleaseChecklist23emm)
 
-- [Post-Mortem Checklist](PostMortem)
+Post-mortem:
+
 - [Post-Mortem Checklist Version 23](PostMortem23)
 
-## Maintenance
+Post-release maintenance:
 
 - [Version 23 Bot Maintenance](BotMaintenance23)
