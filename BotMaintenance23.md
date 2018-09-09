@@ -2,14 +2,18 @@ blackbeard:
 
 - [x] we should revisit AWS here.
 
-bluebeard:
+bluebeard setup:
 
 - [x] create digital ocean droplet
-- [ ] start pages pod
-- [ ] gitea scripts - parse a list of repos and set up gh-pages at `/www` for them (or just run captain hook)
-- [ ] get captain hook pod running
-- [ ] test firewall/ping/whatever
-- [ ] adjust charlesreid1 nginx to point to new server
+- [x] redeploy pod-webhooks
+- [x] start pages pod
+- [x] gitea scripts - parse a list of repos and set up gh-pages at `/www` for them
+- [x] update d-nginx-charlesreid1 to point at new server
+- [x] get captain hook pod running
+- [x] test captain hook bot pod
+
+bluebear bots:
+
 - [ ] stop exist bot pod
 - [ ] clone new bot pod
 - [ ] run keymaker on maya, copy keys over
