@@ -16,6 +16,6 @@ Neither are mission-critical (second one might be, arguably, but passes tests...
         - build rmm from whatever branch you need
         - switch to bot directory and run it
     - [x] actually fake-run the apollo bot (Queneau)
-    - [ ] actually fake-run the ginsberg bot (Poem)
+    - [x] actually fake-run the ginsberg bot (Poem)
     - [ ] actually fake-run the milton bot (Poem)
 
