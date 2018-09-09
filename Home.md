@@ -1,14 +1,10 @@
-Welcome to the rainbow-mind-machine wiki!
-
-## Release Process
-
-### Checklist Templates
+## Release Process: Checklist Templates
 
 - [Release Checklist Template for all mind machines](ReleaseChecklist)
 
 - [Hotfix Checklist Template](HotfixChecklist) (for hotfixes to releases)
 
-### Version 23 Checklists
+## Release Process: Version 23
 
 Release process:
 
