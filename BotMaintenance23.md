@@ -36,12 +36,12 @@ pod-bots on bluebear:
 
 before you run the pods:
 
-- [ ] review hotfixes
-- [ ] bump version number in etup.py
-- [ ] bump version number in readme
-- [ ] bump version number on index of docs
-- [ ] tag new release
-- [ ] release new pypi version
+- [x] review hotfixes
+- [x] bump version number in setup.py
+- [x] bump version number in readme shield
+- [x] bump version number in index shield
+- [x] tag new release (v23.1)
+- [x] release new pypi version
 - [ ] update docker et al to point to correct branch
 - [ ] trigger new dockerhub build
 
