@@ -7,9 +7,9 @@ You went through the release process checklist, got everything ready, packaged i
 
 ## Testing Hotfix
 
-- [ ] Run setup.py build/install/test (smoke test)
+- [ ] Run setup.py build/install/test (smoke test) locally
 - [ ] Push changes to remote
-- [ ] (Wherever the code was breaking:) Clone branch from remote, build with virtualenv, run the code again, test fix
+- [ ] (Wherever the code was breaking:) Clone from remote, check out hotfix branch, build with virtualenv, run the code again, test fix
 - RUN THROUGH RELEASE PROCESS - docker, build/install, etc
 
 ## Deploying Hotfix
