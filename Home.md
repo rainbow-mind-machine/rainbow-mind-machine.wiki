@@ -22,4 +22,4 @@ Post-mortem:
 
 Post-release maintenance:
 
-- [Version 23 Bot Maintenance](BotMaintenance23)
+- [Bot Maintenance Version 23](BotMaintenance23)
