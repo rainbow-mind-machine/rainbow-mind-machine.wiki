@@ -73,11 +73,11 @@ file not found problem:
 
 bluebear fixes to bots, last minute:
 
-- [ ] make changes inside submodule
-- [ ] commit changes
-- [ ] remake container with `docker-compose build --no-cache`
-- [ ] run container
-- [ ] swapping back and forth between publish/no publish. should have done no publish to begin with, and inspected containers one at a time. send logs to json file, use docker logs to inspect each container.
+- [x] make changes inside submodule
+- [x] commit changes
+- [x] remake container with `docker-compose build --no-cache`
+- [x] run container
+- [x] swapping back and forth between publish/no publish. should have done no publish to begin with, and inspected containers one at a time. send logs to json file, use docker logs to inspect each container.
 
 longer term maintenance and writeups:
 
