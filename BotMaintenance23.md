@@ -61,8 +61,15 @@ ok now run the pods:
 
 - [x] update docker-compose and Dockerfiles to point to correct tag
 - [x] get new pod built on bluebear
-- [ ] get new pod running on bluebear
+- [x] get new pod running on bluebear (publish = False)
 
+logging:
+
+- [x] lots of log spew. how do we contain this? (json-file logger added to each container.)
+
+file not found problem:
+
+- [x] apollo data files can't be found?? they're absolute. but still, they're _correct_. (just made them relative)
 
 longer term maintenance and writeups:
 
