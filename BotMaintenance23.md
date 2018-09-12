@@ -54,13 +54,14 @@ shim things in:
 dockerhub:
 
 - ooooookay, wait forever for the dockerhub build system
-- [ ] update docker et al to point to correct branch
-- [ ] trigger new dockerhub build
+- [x] update docker et al to point to correct branch
+- [x] trigger new dockerhub build
 
 ok now run the pods:
 
-- [ ] update docker-compose and Dockerfiles to point to correct tag
-- [ ] get new pods running on bluebear
+- [x] update docker-compose and Dockerfiles to point to correct tag
+- [x] get new pod built on bluebear
+- [ ] get new pod running on bluebear
 
 
 longer term maintenance and writeups:
